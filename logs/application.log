@@ -1,0 +1,23 @@
+2025-09-22 21:53:08 [main] INFO  c.p.m.ManagementEdcApplication - Starting ManagementEdcApplication using Java 24.0.2 on DESKTOP-4NNFK5F with PID 8484 (D:\Pelatihan Pemrograman\management\target\classes started by lenovo in D:\Pelatihan Pemrograman\management)
+2025-09-22 21:53:08 [main] INFO  c.p.m.ManagementEdcApplication - No active profile set, falling back to 1 default profile: "default"
+2025-09-22 21:53:13 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-22 21:53:13 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 261 ms. Found 2 JPA repository interfaces.
+2025-09-22 21:53:18 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port(s): 8080 (http)
+2025-09-22 21:53:18 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-09-22 21:53:18 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-22 21:53:18 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/9.0.83]
+2025-09-22 21:53:19 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-22 21:53:19 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 9842 ms
+2025-09-22 21:53:20 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-22 21:53:20 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 5.6.15.Final
+2025-09-22 21:53:21 [main] INFO  o.h.annotations.common.Version - HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2025-09-22 21:53:22 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-09-22 21:53:23 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-09-22 21:53:23 [main] INFO  org.hibernate.dialect.Dialect - HHH000400: Using dialect: org.hibernate.dialect.PostgreSQLDialect
+2025-09-22 21:53:26 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2025-09-22 21:53:26 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-22 21:53:30 [main] INFO  o.s.s.web.DefaultSecurityFilterChain - Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@391e5ffa, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@f4d391c, org.springframework.security.web.context.SecurityContextPersistenceFilter@4b475742, org.springframework.security.web.header.HeaderWriterFilter@516037be, org.springframework.security.web.authentication.logout.LogoutFilter@163fbbc9, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@2e030cc1, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@dbca149, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@68550d86, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@470b5213, org.springframework.security.web.session.SessionManagementFilter@9de1b85, org.springframework.security.web.access.ExceptionTranslationFilter@52bb3dcd, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@76134251]
+2025-09-22 21:53:30 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-22 21:53:32 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-09-22 21:53:32 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port(s): 8080 (http) with context path ''
+2025-09-22 21:53:32 [main] INFO  c.p.m.ManagementEdcApplication - Started ManagementEdcApplication in 26.971 seconds (JVM running for 28.857)
